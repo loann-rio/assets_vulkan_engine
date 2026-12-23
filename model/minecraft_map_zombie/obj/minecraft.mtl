@@ -1,0 +1,15 @@
+newmtl blocks
+Ka 1 1 1
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd minecraft_atlas.png
+map_d minecraft_atlas.png
+
+newmtl liquid
+Ka 1 1 1
+Kd 1 1 1
+Ks 0 0 0
+d 0.7
+illum 1
+map_Kd minecraft_atlas.png
